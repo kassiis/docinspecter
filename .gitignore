@@ -1,0 +1,11 @@
+__pycache__/
+.venv/
+*.pdf
+build/
+dist/
+!demo.pdf
+PROJECT_HANDOFF.md
+.codex/
+.env*
+*.exe
+*.zip
