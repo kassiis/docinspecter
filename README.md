@@ -6,6 +6,12 @@ DocInspecter shows where a PDF contains text that a reader might miss but a text
 
 **Use trusted test files only.** The parser runs with your user permissions. A clean result cannot establish that a document is safe.
 
+## What if the PDF says more than it shows?
+
+Open the bundled demo.pdf. Compare the page you see with the hidden line flagged in the report. Use trusted test files only.
+
+[Explore the project notebook](https://kassiis.github.io/project-portfolio/#DocInspecter)
+
 ## Run from source
 
 Use Python 3.11 x64 with Tk on Windows. In PowerShell, from the repository root, run
